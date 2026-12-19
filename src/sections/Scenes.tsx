@@ -16,7 +16,7 @@ export function MaterialCopy() {
     <div className="scene" aria-label="The Material">
       <div className="m-copy">
         <p className="label blk" data-m-label>
-          02 — The Material
+          02 / The Material
         </p>
         <h2 className="serif blk" data-m-h1>
           Matter that
@@ -36,7 +36,7 @@ export function LiquidCopy() {
     <div className="scene" aria-label="Liquid Motion">
       <div className="l-copy">
         <p className="label blk" data-l-label>
-          03 — Liquid Motion
+          03 / Liquid Motion
         </p>
         <h2 className="serif blk" data-l-h1>
           Flow is a form
@@ -77,7 +77,7 @@ export function SculpturesCopy() {
     <div className="scene" aria-label="Digital Sculptures">
       <div className="s-head">
         <p className="label blk" data-s-label>
-          04 — Digital Sculptures
+          04 / Digital Sculptures
         </p>
       </div>
       <div className="s-count blk" data-s-count aria-hidden>
@@ -109,7 +109,7 @@ export function FinaleCopy() {
     <div className="scene" aria-label="Finale">
       <div className="f-copy">
         <p className="label blk" data-f-label>
-          05 — The Finale
+          05 / The Finale
         </p>
         <h2 className="serif blk" data-f-h1>
           Everything returns
